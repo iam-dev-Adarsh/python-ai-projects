@@ -95,3 +95,9 @@ vendor/
 *.pdb
 *.so
 *.dylib
+
+# Fake-or-real news project data and generated sample
+2.Fake_or_Truth/Fake.csv
+2.Fake_or_Truth/True.csv
+2.Fake_or_Truth/news.csv
+2.Fake_or_Truth/mytext.txt
